@@ -359,21 +359,35 @@ class _CustomCbtBuilderSheetState extends State<_CustomCbtBuilderSheet> {
         .toList();
   }
 
-  Future<void> _launch() async {
-    if (_selectedPackIds.isEmpty || _launching) return;
-    setState(() => _launching = true);
+  bool _matchesTrack(Question q, ExamTrack track) {
+    final body = q.examBody.toLowerCase();
+    return switch (track) {
+      ExamTrack.ncee => body == 'ncee',
+      ExamTrack.bece => body == 'bece',
+      ExamTrack.waecNeco => body == 'waec' || body == 'neco',
+      ExamTrack.jambUtme => body == 'jamb' && q.paperType.toLowerCase() != 'theory',
+    };
+  }
 
+  Future<List<Question>> _queryMatchingQuestions() async {
     final all = await widget.db.select(widget.db.questions).get();
-    var filtered = all.where((q) => _selectedPackIds.contains(q.packId));
-
+    var filtered = all.where(
+      (q) => _selectedPackIds.contains(q.packId) && _matchesTrack(q, _track),
+    );
     if (_difficulty != 'all') {
       filtered = filtered.where((q) => q.difficulty.toLowerCase() == _difficulty);
     }
     if (_paperType != 'all') {
       filtered = filtered.where((q) => q.paperType.toLowerCase() == _paperType);
     }
+    return filtered.toList();
+  }
 
-    final list = filtered.toList();
+  Future<void> _launch() async {
+    if (_selectedPackIds.isEmpty || _launching) return;
+    setState(() => _launching = true);
+
+    final list = await _queryMatchingQuestions();
     if (_shuffle) {
       list.shuffle(Random());
     }
@@ -599,6 +613,24 @@ class _CustomCbtBuilderSheetState extends State<_CustomCbtBuilderSheet> {
                 onChanged: (v) => setState(() => _shuffle = v),
               ),
               const SizedBox(height: 12),
+              FutureBuilder<List<Question>>(
+                future: _queryMatchingQuestions(),
+                builder: (context, snap) {
+                  final count = snap.data?.length ?? 0;
+                  return Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: Text(
+                      '$count matching ${_track.shortLabel} question(s) available',
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                            color: count > 0
+                                ? context.naija.emerald
+                                : context.naija.coral,
+                            fontWeight: FontWeight.w600,
+                          ),
+                    ),
+                  );
+                },
+              ),
               FilledButton(
                 onPressed: _selectedPackIds.isEmpty || _launching ? null : _launch,
                 style: FilledButton.styleFrom(

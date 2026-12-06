@@ -4,7 +4,7 @@
   "title": "English Language",
   "examTrack": "jamb_utme",
   "nerdcLevel": "SS 1–3 / UTME",
-  "version": 3,
+  "version": 4,
   "lessons": [
     {
       "id": "lesson_eng_1",
@@ -379,6 +379,110 @@
         "3": "Exporting batteries is not in the passage."
       },
       "examinerTip": "Base comprehension answers strictly on the passage text.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_eng_c_9",
+      "relatedLessonId": "lesson_eng_3",
+      "examBody": "NCEE",
+      "examYear": 2023,
+      "paperType": "objective",
+      "stemMarkdown": "Choose the word that is opposite in meaning to *ancient*: The museum displayed an *ancient* bronze head.",
+      "options": [
+        "modern",
+        "old",
+        "heavy",
+        "broken"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "modern",
+      "workedSteps": [
+        "'Ancient' means very old; its opposite is 'modern'."
+      ],
+      "distractorNotes": {
+        "1": "'Old' is a synonym.",
+        "2": "'Heavy' describes weight.",
+        "3": "'Broken' describes condition."
+      },
+      "examinerTip": "Check whether the question asks for same meaning or opposite meaning.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_eng_c_10",
+      "relatedLessonId": "lesson_eng_4",
+      "examBody": "NCEE",
+      "examYear": 2022,
+      "paperType": "objective",
+      "stemMarkdown": "Complete the sentence: Shehu _____ to school early every morning.",
+      "options": [
+        "goes",
+        "go",
+        "going",
+        "gone"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "goes",
+      "workedSteps": [
+        "With a singular third-person subject ('Shehu') in the simple present tense, use 'goes'."
+      ],
+      "distractorNotes": {
+        "1": "'Go' is used with I, you, we, they.",
+        "2": "'Going' requires an auxiliary verb (is going).",
+        "3": "'Gone' requires has/have."
+      },
+      "examinerTip": "Singular subject + present habitual action takes '-s' or '-es'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_eng_c_11",
+      "relatedLessonId": "lesson_eng_5",
+      "examBody": "BECE",
+      "examYear": 2023,
+      "paperType": "objective",
+      "stemMarkdown": "Identify the part of speech of the italicized word: The *brave* firefighter rescued the child.",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Verb",
+        "Pronoun"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "Adjective",
+      "workedSteps": [
+        "'Brave' describes the noun 'firefighter', so it is an adjective."
+      ],
+      "distractorNotes": {
+        "1": "Adverbs modify verbs, adjectives, or other adverbs.",
+        "2": "Verbs show action or state.",
+        "3": "Pronouns replace nouns."
+      },
+      "examinerTip": "Words that describe nouns are adjectives.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_eng_c_12",
+      "relatedLessonId": "lesson_eng_6",
+      "examBody": "BECE",
+      "examYear": 2022,
+      "paperType": "objective",
+      "stemMarkdown": "Choose the correct question tag: You finished the assignment, _____?",
+      "options": [
+        "didn't you",
+        "did you",
+        "haven't you",
+        "weren't you"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "didn't you",
+      "workedSteps": [
+        "A positive past-tense statement ('finished') takes a negative past-tense tag ('didn't you')."
+      ],
+      "distractorNotes": {
+        "1": "Positive statement requires a negative tag.",
+        "2": "Tense mismatch ('have' vs simple past).",
+        "3": "Wrong auxiliary verb."
+      },
+      "examinerTip": "Positive statement → negative tag; Negative statement → positive tag.",
       "difficulty": "easy"
     }
   ]

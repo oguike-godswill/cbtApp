@@ -4,7 +4,7 @@
   "title": "Mathematics",
   "examTrack": "waec_neco",
   "nerdcLevel": "SS 1–3 / UTME",
-  "version": 3,
+  "version": 4,
   "lessons": [
     {
       "id": "lesson_mth_1",
@@ -417,6 +417,112 @@
     {
       "id": "q_mth_c_10",
       "relatedLessonId": "lesson_mth_4",
+      "examBody": "NCEE",
+      "examYear": 2022,
+      "paperType": "objective",
+      "stemMarkdown": "Find the simple interest on ₦5,000 for 2 years at 6% per annum.",
+      "options": [
+        "₦600",
+        "₦300",
+        "₦500",
+        "₦1,200"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "₦600",
+      "workedSteps": [
+        "$I = \\frac{P \\times R \\times T}{100} = \\frac{5000 \\times 6 \\times 2}{100} = \\text{₦}600$."
+      ],
+      "distractorNotes": {
+        "1": "Calculated interest for 1 year only.",
+        "2": "Used 5% instead of 6%.",
+        "3": "Multiplied by 4 instead of 2."
+      },
+      "examinerTip": "Use $I = PRT / 100$.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_mth_c_11",
+      "relatedLessonId": "lesson_mth_5",
+      "examBody": "NCEE",
+      "examYear": 2021,
+      "paperType": "objective",
+      "stemMarkdown": "What is the LCM of 12, 18, and 24?",
+      "options": [
+        "72",
+        "36",
+        "48",
+        "144"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "72",
+      "workedSteps": [
+        "$12 = 2^2 \\times 3$, $18 = 2 \\times 3^2$, $24 = 2^3 \\times 3$.",
+        "LCM $= 2^3 \\times 3^2 = 8 \\times 9 = 72$."
+      ],
+      "distractorNotes": {
+        "1": "36 is not divisible by 24.",
+        "2": "48 is not divisible by 18.",
+        "3": "144 is a common multiple, not the least."
+      },
+      "examinerTip": "Check that every given number divides the LCM without remainder.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_mth_c_12",
+      "relatedLessonId": "lesson_mth_6",
+      "examBody": "BECE",
+      "examYear": 2022,
+      "paperType": "objective",
+      "stemMarkdown": "Calculate the area of a triangle with base $12\\text{ cm}$ and height $9\\text{ cm}$.",
+      "options": [
+        "$54\\text{ cm}^2$",
+        "$108\\text{ cm}^2$",
+        "$21\\text{ cm}^2$",
+        "$42\\text{ cm}^2$"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "54\\text{ cm}^2",
+      "workedSteps": [
+        "Area $= \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 12 \\times 9 = 54\\text{ cm}^2$."
+      ],
+      "distractorNotes": {
+        "1": "Forgot the $\\frac{1}{2}$ factor.",
+        "2": "Added $12 + 9$.",
+        "3": "Calculated perimeter-style sum."
+      },
+      "examinerTip": "Triangle area always has $\\frac{1}{2}$ in front.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_mth_c_13",
+      "relatedLessonId": "lesson_mth_1",
+      "examBody": "BECE",
+      "examYear": 2021,
+      "paperType": "objective",
+      "stemMarkdown": "If $3x - 7 = 14$, find the value of $x$.",
+      "options": [
+        "7",
+        "3",
+        "5",
+        "21"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "7",
+      "workedSteps": [
+        "Add 7 to both sides: $3x = 21$.",
+        "Divide by 3: $x = 7$."
+      ],
+      "distractorNotes": {
+        "1": "Subtracted 7 from 14 instead of adding.",
+        "2": "Arithmetic error.",
+        "3": "Forgot to divide by 3."
+      },
+      "examinerTip": "Move constants to the right-hand side by reversing their sign.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q_mth_c_14",
+      "relatedLessonId": "lesson_mth_2",
       "examBody": "WAEC",
       "examYear": 2023,
       "paperType": "theory",
@@ -443,8 +549,8 @@
       "difficulty": "hard"
     },
     {
-      "id": "q_mth_c_11",
-      "relatedLessonId": "lesson_mth_5",
+      "id": "q_mth_c_15",
+      "relatedLessonId": "lesson_mth_3",
       "examBody": "JAMB",
       "examYear": 2021,
       "paperType": "objective",
@@ -469,8 +575,8 @@
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_c_12",
-      "relatedLessonId": "lesson_mth_6",
+      "id": "q_mth_c_16",
+      "relatedLessonId": "lesson_mth_4",
       "examBody": "WAEC",
       "examYear": 2022,
       "paperType": "objective",
@@ -496,8 +602,8 @@
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_c_13",
-      "relatedLessonId": "lesson_mth_1",
+      "id": "q_mth_c_17",
+      "relatedLessonId": "lesson_mth_5",
       "examBody": "JAMB",
       "examYear": 2023,
       "paperType": "objective",
@@ -523,8 +629,8 @@
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_c_14",
-      "relatedLessonId": "lesson_mth_2",
+      "id": "q_mth_c_18",
+      "relatedLessonId": "lesson_mth_6",
       "examBody": "WAEC",
       "examYear": 2021,
       "paperType": "objective",
@@ -549,8 +655,8 @@
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_c_15",
-      "relatedLessonId": "lesson_mth_3",
+      "id": "q_mth_c_19",
+      "relatedLessonId": "lesson_mth_1",
       "examBody": "NECO",
       "examYear": 2022,
       "paperType": "objective",
@@ -577,8 +683,8 @@
       "difficulty": "easy"
     },
     {
-      "id": "q_mth_c_16",
-      "relatedLessonId": "lesson_mth_4",
+      "id": "q_mth_c_20",
+      "relatedLessonId": "lesson_mth_2",
       "examBody": "JAMB",
       "examYear": 2022,
       "paperType": "objective",
@@ -604,8 +710,8 @@
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_c_17",
-      "relatedLessonId": "lesson_mth_5",
+      "id": "q_mth_c_21",
+      "relatedLessonId": "lesson_mth_3",
       "examBody": "WAEC",
       "examYear": 2023,
       "paperType": "objective",
@@ -631,8 +737,8 @@
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_c_18",
-      "relatedLessonId": "lesson_mth_6",
+      "id": "q_mth_c_22",
+      "relatedLessonId": "lesson_mth_4",
       "examBody": "JAMB",
       "examYear": 2023,
       "paperType": "objective",
