@@ -83,12 +83,17 @@ class PracticeHubScreen extends ConsumerWidget {
                   FilledButton.icon(
                     onPressed: () {
                       final packs = packsAsync.valueOrNull ?? const <SubjectPack>[];
+                      final activeTrackId =
+                          ref.read(preferencesProvider).valueOrNull?.activeTrack ??
+                              'waec_neco';
                       showModalBottomSheet<void>(
                         context: context,
                         isScrollControlled: true,
                         builder: (_) => _CustomCbtBuilderSheet(
                           packs: packs,
                           db: db,
+                          initialTrack: ExamTrack.fromId(activeTrackId),
+                          ref: ref,
                         ),
                       );
                     },
@@ -127,7 +132,9 @@ class PracticeHubScreen extends ConsumerWidget {
                   const SizedBox(height: 10),
                   OutlinedButton(
                     onPressed: () async {
-                      final combo = ref.read(jambComboProvider);
+                      final combo = ref.read(configuredSubjectsByTrackProvider)[
+                              ExamTrack.jambUtme.id] ??
+                          const ['ENG', 'MTH', 'PHY', 'CHM'];
                       final ids = await _fetchQuickJambSample(db, combo);
                       if (context.mounted) {
                         context.push('/exam', extra: {
@@ -174,12 +181,20 @@ class PracticeHubScreen extends ConsumerWidget {
                         Expanded(
                           child: OutlinedButton(
                             onPressed: () async {
-                              final ids = await _fetchQuestionIdsForTrack(db, track, limit: 20);
+                              final configured = ref.read(
+                                      configuredSubjectsByTrackProvider)[track.id] ??
+                                  const [];
+                              final ids = await _fetchQuestionIdsForTrack(
+                                db,
+                                track,
+                                configuredCodes: configured,
+                                limit: 20,
+                              );
                               if (context.mounted) {
                                 context.push('/exam', extra: {
                                   'track': track.id,
                                   'mode': 'study',
-                                  'title': '${track.shortLabel} Study (20Q)',
+                                  'title': '${track.shortLabel} Study (${ids.length}Q)',
                                   'questionIds': ids,
                                 });
                               }
@@ -191,13 +206,21 @@ class PracticeHubScreen extends ConsumerWidget {
                         Expanded(
                           child: FilledButton(
                             onPressed: () async {
-                              final ids = await _fetchQuestionIdsForTrack(db, track, limit: 20);
+                              final configured = ref.read(
+                                      configuredSubjectsByTrackProvider)[track.id] ??
+                                  const [];
+                              final ids = await _fetchQuestionIdsForTrack(
+                                db,
+                                track,
+                                configuredCodes: configured,
+                                limit: 20,
+                              );
                               if (context.mounted) {
                                 context.push('/exam', extra: {
                                   'track': track.id,
                                   'mode': 'timed',
                                   'durationMinutes': 20,
-                                  'title': '${track.shortLabel} Timed (20Q)',
+                                  'title': '${track.shortLabel} Timed (${ids.length}Q)',
                                   'questionIds': ids,
                                 });
                               }
@@ -301,17 +324,32 @@ class PracticeHubScreen extends ConsumerWidget {
   Future<List<String>> _fetchQuestionIdsForTrack(
     AppDatabase db,
     ExamTrack track, {
+    List<String> configuredCodes = const [],
     int limit = 20,
   }) async {
     final rng = Random();
     final all = await db.select(db.questions).get();
+    final packs = await db.select(db.subjectPacks).get();
+    final configuredSet = configuredCodes.map((e) => e.toUpperCase()).toSet();
+    final allowedPackIds = packs
+        .where((p) =>
+            track.supportsSubject(p.subjectCode) &&
+            (configuredSet.isEmpty ||
+                configuredSet.contains(p.subjectCode.toUpperCase())))
+        .map((p) => p.id)
+        .toSet();
+
     final filtered = all.where((q) {
+      if (allowedPackIds.isNotEmpty && !allowedPackIds.contains(q.packId)) {
+        return false;
+      }
       final body = q.examBody.toLowerCase();
       return switch (track) {
         ExamTrack.ncee => body == 'ncee',
         ExamTrack.bece => body == 'bece',
         ExamTrack.waecNeco => body == 'waec' || body == 'neco',
-        ExamTrack.jambUtme => body == 'jamb' || body == 'waec',
+        ExamTrack.jambUtme =>
+          body == 'jamb' && q.paperType.toLowerCase() != 'theory',
       };
     }).toList();
     final chosen = (filtered.isNotEmpty ? filtered : List<Question>.from(all))
@@ -324,10 +362,14 @@ class _CustomCbtBuilderSheet extends StatefulWidget {
   const _CustomCbtBuilderSheet({
     required this.packs,
     required this.db,
+    required this.initialTrack,
+    required this.ref,
   });
 
   final List<SubjectPack> packs;
   final AppDatabase db;
+  final ExamTrack initialTrack;
+  final WidgetRef ref;
 
   @override
   State<_CustomCbtBuilderSheet> createState() => _CustomCbtBuilderSheetState();
@@ -335,7 +377,7 @@ class _CustomCbtBuilderSheet extends StatefulWidget {
 
 class _CustomCbtBuilderSheetState extends State<_CustomCbtBuilderSheet> {
   final Set<String> _selectedPackIds = {};
-  ExamTrack _track = ExamTrack.waecNeco;
+  late ExamTrack _track;
   int _questionCount = 20;
   String _difficulty = 'all';
   String _paperType = 'all';
@@ -347,9 +389,24 @@ class _CustomCbtBuilderSheetState extends State<_CustomCbtBuilderSheet> {
   @override
   void initState() {
     super.initState();
-    final filtered = _packsForTrack(_track);
-    if (filtered.isNotEmpty) {
-      _selectedPackIds.add(filtered.first.id);
+    _track = widget.initialTrack;
+    _loadConfiguredForTrack(_track);
+  }
+
+  void _loadConfiguredForTrack(ExamTrack track) {
+    _selectedPackIds.clear();
+    final configured =
+        widget.ref.read(configuredSubjectsByTrackProvider)[track.id] ??
+            const [];
+    final configuredSet = configured.map((e) => e.toUpperCase()).toSet();
+    final trackPacks = _packsForTrack(track);
+    for (final p in trackPacks) {
+      if (configuredSet.contains(p.subjectCode.toUpperCase())) {
+        _selectedPackIds.add(p.id);
+      }
+    }
+    if (_selectedPackIds.isEmpty && trackPacks.isNotEmpty) {
+      _selectedPackIds.add(trackPacks.first.id);
     }
   }
 
@@ -422,6 +479,20 @@ class _CustomCbtBuilderSheetState extends State<_CustomCbtBuilderSheet> {
       return;
     }
 
+    // Save selected subjects as the user's configured subjects for this track
+    final selectedCodes = widget.packs
+        .where((p) => _selectedPackIds.contains(p.id))
+        .map((p) => p.subjectCode)
+        .toList();
+    if (selectedCodes.isNotEmpty) {
+      final nextMap = Map<String, List<String>>.from(
+        widget.ref.read(configuredSubjectsByTrackProvider),
+      );
+      nextMap[_track.id] = selectedCodes;
+      widget.ref.read(configuredSubjectsByTrackProvider.notifier).state = nextMap;
+      widget.ref.invalidate(dailyPlanProvider);
+    }
+
     Navigator.pop(context);
     context.push('/exam', extra: {
       'track': _track.id,
@@ -481,12 +552,7 @@ class _CustomCbtBuilderSheetState extends State<_CustomCbtBuilderSheet> {
                       selectedColor: context.naija.emeraldSoft,
                       onSelected: (_) => setState(() {
                         _track = t;
-                        final allowedIds =
-                            _packsForTrack(t).map((p) => p.id).toSet();
-                        _selectedPackIds.removeWhere((id) => !allowedIds.contains(id));
-                        if (_selectedPackIds.isEmpty && allowedIds.isNotEmpty) {
-                          _selectedPackIds.add(allowedIds.first);
-                        }
+                        _loadConfiguredForTrack(t);
                       }),
                     ),
                 ],

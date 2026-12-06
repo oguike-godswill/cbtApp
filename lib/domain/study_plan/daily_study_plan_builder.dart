@@ -45,11 +45,21 @@ class DailyPlanData {
 }
 
 class DailyStudyPlanBuilder {
-  static Future<DailyPlanData> build(AppDatabase db, ExamTrack track) async {
+  static Future<DailyPlanData> build(
+    AppDatabase db,
+    ExamTrack track, {
+    List<String>? configuredSubjectCodes,
+  }) async {
     final allPacks = await db.select(db.subjectPacks).get();
-    final packs = allPacks
-        .where((p) => track.supportsSubject(p.subjectCode))
-        .toList();
+    final configuredSet =
+        configuredSubjectCodes?.map((e) => e.toUpperCase()).toSet();
+    final packs = allPacks.where((p) {
+      if (!track.supportsSubject(p.subjectCode)) return false;
+      if (configuredSet != null && configuredSet.isNotEmpty) {
+        return configuredSet.contains(p.subjectCode.toUpperCase());
+      }
+      return true;
+    }).toList();
     final allowedPackIds = packs.map((p) => p.id).toSet();
 
     final allLessonsRaw = await (db.select(db.lessons)

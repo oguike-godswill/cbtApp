@@ -17,6 +17,7 @@ class _LearnHubScreenState extends ConsumerState<LearnHubScreen> {
   final TextEditingController _searchCtrl = TextEditingController();
   List<FtsSearchResult> _searchResults = const [];
   bool _searching = false;
+  bool _onlyConfiguredSubjects = true;
 
   @override
   void dispose() {
@@ -52,6 +53,10 @@ class _LearnHubScreenState extends ConsumerState<LearnHubScreen> {
     final activeTrack = ExamTrack.fromId(
       prefsAsync.valueOrNull?.activeTrack ?? 'waec_neco',
     );
+    final configuredCodes = ref
+        .watch(activeConfiguredSubjectsProvider)
+        .map((c) => c.toUpperCase())
+        .toSet();
 
     return Scaffold(
       appBar: AppBar(
@@ -109,6 +114,23 @@ class _LearnHubScreenState extends ConsumerState<LearnHubScreen> {
               ),
             ),
           ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+            child: Row(
+              children: [
+                FilterChip(
+                  label: Text('My ${activeTrack.shortLabel} Subjects (${configuredCodes.length})'),
+                  selected: _onlyConfiguredSubjects,
+                  onSelected: (v) => setState(() => _onlyConfiguredSubjects = v),
+                ),
+                const SizedBox(width: 8),
+                Text(
+                  _onlyConfiguredSubjects ? 'Filtered to your config' : 'Showing all ${activeTrack.shortLabel}',
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+              ],
+            ),
+          ),
           Expanded(
             child: _searching
                 ? _buildSearchResults(context)
@@ -117,9 +139,15 @@ class _LearnHubScreenState extends ConsumerState<LearnHubScreen> {
                         const Center(child: CircularProgressIndicator()),
                     error: (e, _) => Center(child: Text('Error: $e')),
                     data: (allPacks) {
-                      final packs = allPacks
-                          .where((p) => activeTrack.supportsSubject(p.subjectCode))
-                          .toList();
+                      final packs = allPacks.where((p) {
+                        if (!activeTrack.supportsSubject(p.subjectCode)) {
+                          return false;
+                        }
+                        if (_onlyConfiguredSubjects && configuredCodes.isNotEmpty) {
+                          return configuredCodes.contains(p.subjectCode.toUpperCase());
+                        }
+                        return true;
+                      }).toList();
                       final lessons = lessonsAsync.valueOrNull ?? const <Lesson>[];
                       final progressMap =
                           progressAsync.valueOrNull ?? const <String, LessonProgressData>{};

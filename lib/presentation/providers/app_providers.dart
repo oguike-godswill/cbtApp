@@ -17,9 +17,22 @@ final seedProgressProvider = StateProvider<(int loaded, int total)?>(
   (ref) => null,
 );
 
-final jambComboProvider = StateProvider<List<String>>(
-  (ref) => const ['ENG', 'MTH', 'PHY', 'CHM'],
+final configuredSubjectsByTrackProvider =
+    StateProvider<Map<String, List<String>>>(
+  (ref) => {
+    ExamTrack.ncee.id: ['MTH', 'ENG', 'CIV', 'AGR'],
+    ExamTrack.bece.id: ['MTH', 'ENG', 'BIO', 'CIV'],
+    ExamTrack.waecNeco.id: ['ENG', 'MTH', 'BIO', 'CHM', 'PHY', 'ECO'],
+    ExamTrack.jambUtme.id: ['ENG', 'MTH', 'PHY', 'CHM'],
+  },
 );
+
+final activeConfiguredSubjectsProvider = Provider<List<String>>((ref) {
+  final trackId =
+      ref.watch(preferencesProvider).valueOrNull?.activeTrack ?? 'waec_neco';
+  final map = ref.watch(configuredSubjectsByTrackProvider);
+  return map[trackId] ?? const ['ENG', 'MTH'];
+});
 
 class PreferencesNotifier extends AsyncNotifier<StudyPreference> {
   @override
@@ -81,7 +94,13 @@ final preferencesProvider =
 final dailyPlanProvider = FutureProvider<DailyPlanData>((ref) async {
   final db = ref.read(databaseProvider);
   final prefs = await ref.watch(preferencesProvider.future);
-  return DailyStudyPlanBuilder.build(db, ExamTrack.fromId(prefs.activeTrack));
+  final track = ExamTrack.fromId(prefs.activeTrack);
+  final configured = ref.watch(configuredSubjectsByTrackProvider)[track.id];
+  return DailyStudyPlanBuilder.build(
+    db,
+    track,
+    configuredSubjectCodes: configured,
+  );
 });
 
 final subjectPacksProvider = FutureProvider<List<SubjectPack>>((ref) async {

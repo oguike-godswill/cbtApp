@@ -98,13 +98,12 @@ class HomeScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: 16),
               ],
-              if (activeTrack == ExamTrack.jambUtme) ...[
-                _JambComboCard(
-                  combo: ref.watch(jambComboProvider),
-                  onEdit: () => _showJambComboDialog(context, ref),
-                ),
-                const SizedBox(height: 16),
-              ],
+              _ConfiguredSubjectsCard(
+                track: activeTrack,
+                subjects: ref.watch(activeConfiguredSubjectsProvider),
+                onEdit: () => _showConfigureSubjectsDialog(context, ref, activeTrack),
+              ),
+              const SizedBox(height: 16),
               if (!prefs.diagnosticCompleted) ...[
                 _DiagnosticBanner(
                   onStart: () => _showDiagnosticDialog(context, ref, activeTrack),
@@ -234,11 +233,19 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
-  Future<void> _showJambComboDialog(BuildContext context, WidgetRef ref) async {
-    final current = ref.read(jambComboProvider);
-    final selected = Set<String>.from(current)..add('ENG');
-    final electives = ExamTrack.jambUtme.allowedSubjectCodes
-        .where((c) => c != 'ENG')
+  Future<void> _showConfigureSubjectsDialog(
+    BuildContext context,
+    WidgetRef ref,
+    ExamTrack track,
+  ) async {
+    final currentMap = ref.read(configuredSubjectsByTrackProvider);
+    final current = currentMap[track.id] ?? const ['ENG', 'MTH'];
+    final isJamb = track == ExamTrack.jambUtme;
+    final selected = Set<String>.from(current);
+    if (isJamb) selected.add('ENG');
+
+    final available = track.allowedSubjectCodes
+        .where((c) => !isJamb || c != 'ENG')
         .toList()
       ..sort();
 
@@ -246,7 +253,7 @@ class HomeScreen extends ConsumerWidget {
       context: context,
       builder: (ctx) => StatefulBuilder(
         builder: (ctx, setLocal) => AlertDialog(
-          title: const Text('JAMB 4-Subject Combination'),
+          title: Text('My ${track.shortLabel} Subjects'),
           content: SizedBox(
             width: 340,
             child: SingleChildScrollView(
@@ -254,20 +261,25 @@ class HomeScreen extends ConsumerWidget {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('Use of English (ENG) is compulsory. Pick 3 electives:'),
+                  Text(
+                    isJamb
+                        ? 'Use of English (ENG) is compulsory. Pick 3 electives (4 total):'
+                        : 'Select your ${track.shortLabel} subjects (used across Home, Learn & Quick Exams):',
+                  ),
                   const SizedBox(height: 10),
                   Wrap(
                     spacing: 6,
                     runSpacing: 6,
                     children: [
-                      for (final code in electives)
+                      for (final code in available)
                         FilterChip(
                           label: Text(code),
                           selected: selected.contains(code),
                           onSelected: (on) {
                             setLocal(() {
                               if (on) {
-                                if (selected.length < 4) selected.add(code);
+                                if (isJamb && selected.length >= 4) return;
+                                selected.add(code);
                               } else {
                                 selected.remove(code);
                               }
@@ -286,14 +298,21 @@ class HomeScreen extends ConsumerWidget {
               child: const Text('Cancel'),
             ),
             FilledButton(
-              onPressed: selected.length == 4
+              onPressed: (isJamb ? selected.length == 4 : selected.isNotEmpty)
                   ? () {
-                      ref.read(jambComboProvider.notifier).state =
-                          selected.toList();
+                      final nextMap = Map<String, List<String>>.from(currentMap);
+                      nextMap[track.id] = selected.toList();
+                      ref.read(configuredSubjectsByTrackProvider.notifier).state =
+                          nextMap;
+                      ref.invalidate(dailyPlanProvider);
                       Navigator.pop(ctx);
                     }
                   : null,
-              child: Text('Save (${selected.length}/4)'),
+              child: Text(
+                isJamb
+                    ? 'Save (${selected.length}/4)'
+                    : 'Save (${selected.length})',
+              ),
             ),
           ],
         ),
@@ -592,13 +611,15 @@ class _DailyStepTile extends StatelessWidget {
   }
 }
 
-class _JambComboCard extends StatelessWidget {
-  const _JambComboCard({
-    required this.combo,
+class _ConfiguredSubjectsCard extends StatelessWidget {
+  const _ConfiguredSubjectsCard({
+    required this.track,
+    required this.subjects,
     required this.onEdit,
   });
 
-  final List<String> combo;
+  final ExamTrack track;
+  final List<String> subjects;
   final VoidCallback onEdit;
 
   @override
@@ -606,12 +627,12 @@ class _JambComboCard extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: Icon(Icons.layers_outlined, color: context.naija.emerald),
-        title: const Text('JAMB 4-Subject Combination'),
+        title: Text('My ${track.shortLabel} Subjects'),
         subtitle: Text(
-          combo.join(' · '),
+          subjects.join(' · '),
           style: Theme.of(context).textTheme.bodySmall?.merge(AppTheme.monoTabular),
         ),
-        trailing: TextButton(onPressed: onEdit, child: const Text('Change')),
+        trailing: TextButton(onPressed: onEdit, child: const Text('Configure')),
       ),
     );
   }
