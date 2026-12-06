@@ -4,7 +4,7 @@
   "title": "Economics",
   "examTrack": "waec_neco",
   "nerdcLevel": "SS 1–3 / UTME",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "id": "lesson_eco_1",
@@ -97,409 +97,57 @@
       "difficulty": "easy"
     },
     {
-      "id": "q_eco_x_1",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 85 - 3P$ and $Q_s = 5 + 5P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 10, Q^* = 55$",
-        "$P^* = 12, Q^* = 51$",
-        "$P^* = 10, Q^* = 61$",
-        "$P^* = 9, Q^* = 57$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "P* = 10, Q* = 55",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $85 - 3P = 5 + 5P \\implies 80 = 8P \\implies P^* = 10$.",
-        "Substitute $P^* = 10$: $Q^* = 5 + 5(10) = 55$."
-      ],
-      "distractorNotes": {
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_2",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 49 - 2P$ and $Q_s = 14 + 5P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 7, Q^* = 35$",
-        "$P^* = 5, Q^* = 39$",
-        "$P^* = 5, Q^* = 45$",
-        "$P^* = 4, Q^* = 41$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "P* = 5, Q* = 39",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $49 - 2P = 14 + 5P \\implies 35 = 7P \\implies P^* = 5$.",
-        "Substitute $P^* = 5$: $Q^* = 14 + 5(5) = 39$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_3",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 68 - 2P$ and $Q_s = 8 + 3P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 14, Q^* = 40$",
-        "$P^* = 12, Q^* = 50$",
-        "$P^* = 12, Q^* = 44$",
-        "$P^* = 11, Q^* = 46$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "P* = 12, Q* = 44",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $68 - 2P = 8 + 3P \\implies 60 = 5P \\implies P^* = 12$.",
-        "Substitute $P^* = 12$: $Q^* = 8 + 3(12) = 44$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_4",
+      "id": "q_eco_c_3",
       "relatedLessonId": "lesson_eco_1",
       "examBody": "JAMB",
       "examYear": 2022,
       "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 45 - 2P$ and $Q_s = 15 + 4P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
+      "stemMarkdown": "If the price of a commodity rises by 10% and quantity demanded falls by 20%, the price elasticity of demand (PED) is _____.",
       "options": [
-        "$P^* = 7, Q^* = 31$",
-        "$P^* = 5, Q^* = 41$",
-        "$P^* = 4, Q^* = 37$",
-        "$P^* = 5, Q^* = 35$"
+        "2.0 (elastic)",
+        "0.5 (inelastic)",
+        "1.0 (unitary)",
+        "10.0 (perfectly elastic)"
       ],
-      "correctIndex": 3,
-      "answerSummary": "P* = 5, Q* = 35",
+      "correctIndex": 0,
+      "answerSummary": "2.0 (elastic)",
       "workedSteps": [
-        "Equate $Q_d = Q_s$: $45 - 2P = 15 + 4P \\implies 30 = 6P \\implies P^* = 5$.",
-        "Substitute $P^* = 5$: $Q^* = 15 + 4(5) = 35$."
+        "$\\text{PED} = \\left|\\frac{\\%\\Delta Q_d}{\\%\\Delta P}\\right| = \\frac{20\\%}{10\\%} = 2.0$.",
+        "Since $\\text{PED} > 1$, demand is elastic."
       ],
       "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$."
+        "1": "Divided $\\%\\Delta P$ by $\\%\\Delta Q_d$ instead.",
+        "2": "Unitary elasticity requires equal percentage changes.",
+        "3": "Incorrect division."
       },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
+      "examinerTip": "PED = (% change in Quantity) ÷ (% change in Price).",
       "difficulty": "medium"
     },
     {
-      "id": "q_eco_x_5",
+      "id": "q_eco_c_4",
       "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
+      "examBody": "WAEC",
       "examYear": 2023,
       "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 55 - 3P$ and $Q_s = 10 + 2P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
+      "stemMarkdown": "Which monetary policy tool does the Central Bank of Nigeria (CBN) use to buy or sell government securities to control money supply?",
       "options": [
-        "$P^* = 9, Q^* = 28$",
-        "$P^* = 11, Q^* = 24$",
-        "$P^* = 9, Q^* = 34$",
-        "$P^* = 8, Q^* = 30$"
+        "Open Market Operations (OMO)",
+        "Fiscal deficit",
+        "Tariff quota",
+        "Price control"
       ],
       "correctIndex": 0,
-      "answerSummary": "P* = 9, Q* = 28",
+      "answerSummary": "Open Market Operations (OMO)",
       "workedSteps": [
-        "Equate $Q_d = Q_s$: $55 - 3P = 10 + 2P \\implies 45 = 5P \\implies P^* = 9$.",
-        "Substitute $P^* = 9$: $Q^* = 10 + 2(9) = 28$."
+        "Open Market Operations (OMO) involve buying/selling treasury bills and bonds to regulate commercial bank liquidity."
       ],
       "distractorNotes": {
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
+        "1": "Fiscal deficit is government budget policy, not CBN monetary policy.",
+        "2": "Tariffs are trade policy tools.",
+        "3": "Price control is direct market regulation."
       },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_6",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 78 - 3P$ and $Q_s = 12 + 3P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 13, Q^* = 41$",
-        "$P^* = 11, Q^* = 45$",
-        "$P^* = 11, Q^* = 51$",
-        "$P^* = 10, Q^* = 47$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "P* = 11, Q* = 45",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $78 - 3P = 12 + 3P \\implies 66 = 6P \\implies P^* = 11$.",
-        "Substitute $P^* = 11$: $Q^* = 12 + 3(11) = 45$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_7",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 47 - 4P$ and $Q_s = 11 + 2P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 8, Q^* = 19$",
-        "$P^* = 6, Q^* = 29$",
-        "$P^* = 6, Q^* = 23$",
-        "$P^* = 5, Q^* = 25$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "P* = 6, Q* = 23",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $47 - 4P = 11 + 2P \\implies 36 = 6P \\implies P^* = 6$.",
-        "Substitute $P^* = 6$: $Q^* = 11 + 2(6) = 23$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_8",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 55 - 3P$ and $Q_s = 13 + 4P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 8, Q^* = 33$",
-        "$P^* = 6, Q^* = 43$",
-        "$P^* = 5, Q^* = 39$",
-        "$P^* = 6, Q^* = 37$"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "P* = 6, Q* = 37",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $55 - 3P = 13 + 4P \\implies 42 = 7P \\implies P^* = 6$.",
-        "Substitute $P^* = 6$: $Q^* = 13 + 4(6) = 37$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_9",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 93 - 5P$ and $Q_s = 13 + 3P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 10, Q^* = 43$",
-        "$P^* = 12, Q^* = 39$",
-        "$P^* = 10, Q^* = 49$",
-        "$P^* = 9, Q^* = 45$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "P* = 10, Q* = 43",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $93 - 5P = 13 + 3P \\implies 80 = 8P \\implies P^* = 10$.",
-        "Substitute $P^* = 10$: $Q^* = 13 + 3(10) = 43$."
-      ],
-      "distractorNotes": {
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_10",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 55 - 5P$ and $Q_s = 6 + 2P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 9, Q^* = 16$",
-        "$P^* = 7, Q^* = 20$",
-        "$P^* = 7, Q^* = 26$",
-        "$P^* = 6, Q^* = 22$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "P* = 7, Q* = 20",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $55 - 5P = 6 + 2P \\implies 49 = 7P \\implies P^* = 7$.",
-        "Substitute $P^* = 7$: $Q^* = 6 + 2(7) = 20$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_11",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2023,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 50 - 2P$ and $Q_s = 10 + 2P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 12, Q^* = 26$",
-        "$P^* = 10, Q^* = 36$",
-        "$P^* = 10, Q^* = 30$",
-        "$P^* = 9, Q^* = 32$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "P* = 10, Q* = 30",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $50 - 2P = 10 + 2P \\implies 40 = 4P \\implies P^* = 10$.",
-        "Substitute $P^* = 10$: $Q^* = 10 + 2(10) = 30$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_12",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 49 - 2P$ and $Q_s = 13 + 2P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 11, Q^* = 27$",
-        "$P^* = 9, Q^* = 37$",
-        "$P^* = 8, Q^* = 33$",
-        "$P^* = 9, Q^* = 31$"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "P* = 9, Q* = 31",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $49 - 2P = 13 + 2P \\implies 36 = 4P \\implies P^* = 9$.",
-        "Substitute $P^* = 9$: $Q^* = 13 + 2(9) = 31$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_13",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 100 - 4P$ and $Q_s = 12 + 4P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 11, Q^* = 56$",
-        "$P^* = 13, Q^* = 52$",
-        "$P^* = 11, Q^* = 62$",
-        "$P^* = 10, Q^* = 58$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "P* = 11, Q* = 56",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $100 - 4P = 12 + 4P \\implies 88 = 8P \\implies P^* = 11$.",
-        "Substitute $P^* = 11$: $Q^* = 12 + 4(11) = 56$."
-      ],
-      "distractorNotes": {
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_14",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 75 - 2P$ and $Q_s = 12 + 5P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 11, Q^* = 53$",
-        "$P^* = 9, Q^* = 57$",
-        "$P^* = 9, Q^* = 63$",
-        "$P^* = 8, Q^* = 59$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "P* = 9, Q* = 57",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $75 - 2P = 12 + 5P \\implies 63 = 7P \\implies P^* = 9$.",
-        "Substitute $P^* = 9$: $Q^* = 12 + 5(9) = 57$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "2": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_eco_x_15",
-      "relatedLessonId": "lesson_eco_1",
-      "examBody": "JAMB",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "Given $Q_d = 47 - 3P$ and $Q_s = 11 + 3P$, find the equilibrium price $P^*$ and quantity $Q^*$.",
-      "options": [
-        "$P^* = 8, Q^* = 25$",
-        "$P^* = 6, Q^* = 35$",
-        "$P^* = 6, Q^* = 29$",
-        "$P^* = 5, Q^* = 31$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "P* = 6, Q* = 29",
-      "workedSteps": [
-        "Equate $Q_d = Q_s$: $47 - 3P = 11 + 3P \\implies 36 = 6P \\implies P^* = 6$.",
-        "Substitute $P^* = 6$: $Q^* = 11 + 3(6) = 29$."
-      ],
-      "distractorNotes": {
-        "0": "Does not satisfy $Q_d = Q_s$.",
-        "1": "Does not satisfy $Q_d = Q_s$.",
-        "3": "Does not satisfy $Q_d = Q_s$."
-      },
-      "examinerTip": "Verify $P^*$ in both $Q_d$ and $Q_s$.",
-      "difficulty": "medium"
+      "examinerTip": "CBN monetary tools: OMO, Bank Rate (MPR), Cash Reserve Ratio (CRR).",
+      "difficulty": "easy"
     }
   ]
 }

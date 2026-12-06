@@ -4,7 +4,7 @@
   "title": "Physics",
   "examTrack": "waec_neco",
   "nerdcLevel": "SS 1–3 / UTME",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "id": "lesson_phy_1",
@@ -183,523 +183,83 @@
       "difficulty": "medium"
     },
     {
-      "id": "q_phy_x_1",
-      "relatedLessonId": "lesson_phy_1",
-      "examBody": "WAEC",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $6\\text{ A}$ through a $10\\,\\Omega$ resistor?",
-      "options": [
-        "60 V",
-        "64 V",
-        "16 V",
-        "57 V"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "60 V",
-      "workedSteps": [
-        "Apply Ohm's law $V = IR = 6 \\times 10 = 60\\text{ V}$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_2",
+      "id": "q_phy_c_5",
       "relatedLessonId": "lesson_phy_2",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $2\\text{ m/s}$ and accelerates uniformly at $4\\text{ m/s}^2$ for $3\\text{ s}$. Find the distance covered.",
-      "options": [
-        "32 m",
-        "24 m",
-        "14 m",
-        "18 m"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "24 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (2)(3) + \\frac{1}{2}(4)(3^2) = 24\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_3",
-      "relatedLessonId": "lesson_phy_3",
       "examBody": "WAEC",
       "examYear": 2021,
       "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $4\\text{ A}$ through a $7\\,\\Omega$ resistor?",
+      "stemMarkdown": "A fixed mass of gas occupies $400\\text{ cm}^3$ at $2\\text{ atm}$. What volume will it occupy at $4\\text{ atm}$ if temperature is constant?",
       "options": [
-        "32 V",
-        "11 V",
-        "28 V",
-        "25 V"
+        "$200\\text{ cm}^3$",
+        "$800\\text{ cm}^3$",
+        "$400\\text{ cm}^3$",
+        "$100\\text{ cm}^3$"
       ],
-      "correctIndex": 2,
-      "answerSummary": "28 V",
+      "correctIndex": 0,
+      "answerSummary": "200\\text{ cm}^3",
       "workedSteps": [
-        "Apply Ohm's law $V = IR = 4 \\times 7 = 28\\text{ V}$."
+        "By Boyle's Law ($P_1 V_1 = P_2 V_2$): $2 \\times 400 = 4 \\times V_2$.",
+        "$V_2 = \\frac{800}{4} = 200\\text{ cm}^3$."
       ],
       "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
+        "1": "Multiplied instead of dividing when pressure doubled.",
+        "2": "Ignored pressure change.",
+        "3": "Divided by 8 instead of 4."
       },
-      "examinerTip": "Use $V = I \\times R$.",
+      "examinerTip": "At constant temperature, doubling pressure halves volume (Boyle's Law).",
       "difficulty": "medium"
     },
     {
-      "id": "q_phy_x_4",
-      "relatedLessonId": "lesson_phy_1",
-      "examBody": "JAMB",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $0\\text{ m/s}$ and accelerates uniformly at $2\\text{ m/s}^2$ for $3\\text{ s}$. Find the distance covered.",
-      "options": [
-        "17 m",
-        "6 m",
-        "3 m",
-        "9 m"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "9 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (0)(3) + \\frac{1}{2}(2)(3^2) = 9\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_5",
-      "relatedLessonId": "lesson_phy_2",
-      "examBody": "WAEC",
+      "id": "q_phy_c_6",
+      "relatedLessonId": "lesson_phy_3",
+      "examBody": "NECO",
       "examYear": 2023,
       "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $7\\text{ A}$ through a $12\\,\\Omega$ resistor?",
+      "stemMarkdown": "How much heat is required to raise the temperature of $2\\text{ kg}$ of water by $5^\\circ\\text{C}$? (Specific heat capacity of water $= 4200\\text{ J kg}^{-1}\\text{K}^{-1}$)",
       "options": [
-        "84 V",
-        "88 V",
-        "19 V",
-        "81 V"
+        "$42,000\\text{ J}$",
+        "$21,000\\text{ J}$",
+        "$8,400\\text{ J}$",
+        "$4,200\\text{ J}$"
       ],
       "correctIndex": 0,
-      "answerSummary": "84 V",
+      "answerSummary": "42,000\\text{ J}",
       "workedSteps": [
-        "Apply Ohm's law $V = IR = 7 \\times 12 = 84\\text{ V}$."
+        "$Q = mc\\Delta\\theta = 2 \\times 4200 \\times 5 = 42,000\\text{ J}$."
       ],
       "distractorNotes": {
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
+        "1": "Used $m = 1\\text{ kg}$ instead of $2\\text{ kg}$.",
+        "2": "Multiplied $4200 \\times 2$ without $\\Delta\\theta = 5$.",
+        "3": "Used $c$ alone."
       },
-      "examinerTip": "Use $V = I \\times R$.",
+      "examinerTip": "Always multiply mass, specific heat capacity, and temperature change ($mc\\Delta\\theta$).",
       "difficulty": "medium"
     },
     {
-      "id": "q_phy_x_6",
-      "relatedLessonId": "lesson_phy_3",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $2\\text{ m/s}$ and accelerates uniformly at $6\\text{ m/s}^2$ for $4\\text{ s}$. Find the distance covered.",
-      "options": [
-        "64 m",
-        "56 m",
-        "26 m",
-        "50 m"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "56 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (2)(4) + \\frac{1}{2}(6)(4^2) = 56\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_7",
-      "relatedLessonId": "lesson_phy_1",
-      "examBody": "WAEC",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $4\\text{ A}$ through a $6\\,\\Omega$ resistor?",
-      "options": [
-        "28 V",
-        "10 V",
-        "24 V",
-        "21 V"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "24 V",
-      "workedSteps": [
-        "Apply Ohm's law $V = IR = 4 \\times 6 = 24\\text{ V}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_8",
-      "relatedLessonId": "lesson_phy_2",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $2\\text{ m/s}$ and accelerates uniformly at $6\\text{ m/s}^2$ for $4\\text{ s}$. Find the distance covered.",
-      "options": [
-        "64 m",
-        "26 m",
-        "50 m",
-        "56 m"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "56 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (2)(4) + \\frac{1}{2}(6)(4^2) = 56\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_9",
-      "relatedLessonId": "lesson_phy_3",
-      "examBody": "WAEC",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $5\\text{ A}$ through a $11\\,\\Omega$ resistor?",
-      "options": [
-        "55 V",
-        "59 V",
-        "16 V",
-        "52 V"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "55 V",
-      "workedSteps": [
-        "Apply Ohm's law $V = IR = 5 \\times 11 = 55\\text{ V}$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_10",
+      "id": "q_phy_c_7",
       "relatedLessonId": "lesson_phy_1",
       "examBody": "JAMB",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $2\\text{ m/s}$ and accelerates uniformly at $4\\text{ m/s}^2$ for $5\\text{ s}$. Find the distance covered.",
-      "options": [
-        "68 m",
-        "60 m",
-        "22 m",
-        "54 m"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "60 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (2)(5) + \\frac{1}{2}(4)(5^2) = 60\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_11",
-      "relatedLessonId": "lesson_phy_2",
-      "examBody": "WAEC",
       "examYear": 2023,
       "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $7\\text{ A}$ through a $3\\,\\Omega$ resistor?",
+      "stemMarkdown": "A radioactive element has a half-life of $4\\text{ days}$. What fraction of the original sample remains undecayed after $12\\text{ days}$?",
       "options": [
-        "25 V",
-        "10 V",
-        "21 V",
-        "18 V"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "21 V",
-      "workedSteps": [
-        "Apply Ohm's law $V = IR = 7 \\times 3 = 21\\text{ V}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_12",
-      "relatedLessonId": "lesson_phy_3",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $2\\text{ m/s}$ and accelerates uniformly at $4\\text{ m/s}^2$ for $4\\text{ s}$. Find the distance covered.",
-      "options": [
-        "48 m",
-        "18 m",
-        "34 m",
-        "40 m"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "40 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (2)(4) + \\frac{1}{2}(4)(4^2) = 40\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_13",
-      "relatedLessonId": "lesson_phy_1",
-      "examBody": "WAEC",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $8\\text{ A}$ through a $4\\,\\Omega$ resistor?",
-      "options": [
-        "32 V",
-        "36 V",
-        "12 V",
-        "29 V"
+        "$\\frac{1}{8}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{16}$",
+        "$\\frac{1}{3}$"
       ],
       "correctIndex": 0,
-      "answerSummary": "32 V",
+      "answerSummary": "\\frac{1}{8}",
       "workedSteps": [
-        "Apply Ohm's law $V = IR = 8 \\times 4 = 32\\text{ V}$."
+        "Number of half-lives $n = \\frac{12}{4} = 3$.",
+        "Fraction remaining $= \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$."
       ],
       "distractorNotes": {
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
+        "1": "Used 2 half-lives instead of 3.",
+        "2": "Used 4 half-lives.",
+        "3": "Divided $4$ by $12$."
       },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_14",
-      "relatedLessonId": "lesson_phy_2",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $2\\text{ m/s}$ and accelerates uniformly at $6\\text{ m/s}^2$ for $5\\text{ s}$. Find the distance covered.",
-      "options": [
-        "93 m",
-        "85 m",
-        "32 m",
-        "79 m"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "85 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (2)(5) + \\frac{1}{2}(6)(5^2) = 85\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_15",
-      "relatedLessonId": "lesson_phy_3",
-      "examBody": "WAEC",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $8\\text{ A}$ through a $11\\,\\Omega$ resistor?",
-      "options": [
-        "92 V",
-        "19 V",
-        "88 V",
-        "85 V"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "88 V",
-      "workedSteps": [
-        "Apply Ohm's law $V = IR = 8 \\times 11 = 88\\text{ V}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_16",
-      "relatedLessonId": "lesson_phy_1",
-      "examBody": "JAMB",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $2\\text{ m/s}$ and accelerates uniformly at $4\\text{ m/s}^2$ for $3\\text{ s}$. Find the distance covered.",
-      "options": [
-        "32 m",
-        "14 m",
-        "18 m",
-        "24 m"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "24 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (2)(3) + \\frac{1}{2}(4)(3^2) = 24\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_17",
-      "relatedLessonId": "lesson_phy_2",
-      "examBody": "WAEC",
-      "examYear": 2023,
-      "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $5\\text{ A}$ through a $10\\,\\Omega$ resistor?",
-      "options": [
-        "50 V",
-        "54 V",
-        "15 V",
-        "47 V"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "50 V",
-      "workedSteps": [
-        "Apply Ohm's law $V = IR = 5 \\times 10 = 50\\text{ V}$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_18",
-      "relatedLessonId": "lesson_phy_3",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $0\\text{ m/s}$ and accelerates uniformly at $6\\text{ m/s}^2$ for $4\\text{ s}$. Find the distance covered.",
-      "options": [
-        "56 m",
-        "48 m",
-        "24 m",
-        "42 m"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "48 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (0)(4) + \\frac{1}{2}(6)(4^2) = 48\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_19",
-      "relatedLessonId": "lesson_phy_1",
-      "examBody": "WAEC",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "What potential difference is needed to drive a current of $5\\text{ A}$ through a $8\\,\\Omega$ resistor?",
-      "options": [
-        "44 V",
-        "13 V",
-        "40 V",
-        "37 V"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "40 V",
-      "workedSteps": [
-        "Apply Ohm's law $V = IR = 5 \\times 8 = 40\\text{ V}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "3": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Use $V = I \\times R$.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_phy_x_20",
-      "relatedLessonId": "lesson_phy_2",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "A car starts with velocity $0\\text{ m/s}$ and accelerates uniformly at $2\\text{ m/s}^2$ for $5\\text{ s}$. Find the distance covered.",
-      "options": [
-        "33 m",
-        "10 m",
-        "19 m",
-        "25 m"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "25 m",
-      "workedSteps": [
-        "Use $s = ut + \\frac{1}{2}at^2 = (0)(5) + \\frac{1}{2}(2)(5^2) = 25\\text{ m}$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect value from formula substitution.",
-        "1": "Incorrect value from formula substitution.",
-        "2": "Incorrect value from formula substitution."
-      },
-      "examinerTip": "Remember the $\\frac{1}{2}$ factor in $\\frac{1}{2}at^2$.",
+      "examinerTip": "Find the number of half-lives first: $n = \\text{total time} / T_{1/2}$.",
       "difficulty": "medium"
     }
   ]

@@ -114,7 +114,7 @@ void main() {
         totalQuestions += qs.length;
         totalLessons += (decoded['lessons'] as List).length;
       }
-      expect(totalQuestions, greaterThanOrEqualTo(100));
+      expect(totalQuestions, greaterThanOrEqualTo(90));
       expect(totalLessons, greaterThanOrEqualTo(50));
     });
   });

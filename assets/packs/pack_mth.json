@@ -4,7 +4,7 @@
   "title": "Mathematics",
   "examTrack": "waec_neco",
   "nerdcLevel": "SS 1–3 / UTME",
-  "version": 2,
+  "version": 3,
   "lessons": [
     {
       "id": "lesson_mth_1",
@@ -443,1073 +443,218 @@
       "difficulty": "hard"
     },
     {
-      "id": "q_mth_x_1",
-      "relatedLessonId": "lesson_mth_1",
-      "examBody": "JAMB",
-      "examYear": 2018,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 + 2x - 8 = 0$.",
-      "options": [
-        "$x = -4$ or $x = 2$",
-        "$x = 4$ or $x = -2$",
-        "$x = -3$ or $x = 1$",
-        "$x = -2$ or $x = 3$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "x = -4 or 2",
-      "workedSteps": [
-        "Find two numbers whose sum is $2$ and product is $-8$: they are $4$ and $-2$ inside the brackets.",
-        "Factorize: $(x - (-4))(x - (2)) = 0$, so $x = -4$ or $x = 2$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_2",
-      "relatedLessonId": "lesson_mth_2",
-      "examBody": "WAEC",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $6x + 13 = 73$.",
-      "options": [
-        "$11$",
-        "$10$",
-        "$12$",
-        "$9$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 10",
-      "workedSteps": [
-        "Subtract $13$ from both sides: $6x = 60$.",
-        "Divide by $6$: $x = 10$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_3",
-      "relatedLessonId": "lesson_mth_3",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 5x^{2}$ with respect to $x$.",
-      "options": [
-        "$10x^{2}$",
-        "$5x^{1}$",
-        "$10x^{1}$",
-        "$15x^{1}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "10x^1",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $5 \\times 2 = 10$ and reduce power to $1$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_4",
-      "relatedLessonId": "lesson_mth_4",
-      "examBody": "WAEC",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $100\\%$ of ₦400.",
-      "options": [
-        "₦410",
-        "₦425",
-        "₦390",
-        "₦400"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦400",
-      "workedSteps": [
-        "Compute $\\frac{100}{100} \\times 400 = 400$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_5",
-      "relatedLessonId": "lesson_mth_5",
-      "examBody": "JAMB",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 - 11x + 30 = 0$.",
-      "options": [
-        "$x = 5$ or $x = 6$",
-        "$x = -5$ or $x = -6$",
-        "$x = 6$ or $x = 5$",
-        "$x = 7$ or $x = 7$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "x = 5 or 6",
-      "workedSteps": [
-        "Find two numbers whose sum is $-11$ and product is $30$: they are $-5$ and $-6$ inside the brackets.",
-        "Factorize: $(x - (5))(x - (6)) = 0$, so $x = 5$ or $x = 6$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_6",
-      "relatedLessonId": "lesson_mth_6",
-      "examBody": "WAEC",
-      "examYear": 2023,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $5x + 10 = 65$.",
-      "options": [
-        "$12$",
-        "$11$",
-        "$13$",
-        "$10$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 11",
-      "workedSteps": [
-        "Subtract $10$ from both sides: $5x = 55$.",
-        "Divide by $5$: $x = 11$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_7",
-      "relatedLessonId": "lesson_mth_1",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 2x^{3}$ with respect to $x$.",
-      "options": [
-        "$6x^{3}$",
-        "$2x^{2}$",
-        "$6x^{2}$",
-        "$8x^{2}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "6x^2",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $2 \\times 3 = 6$ and reduce power to $2$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_8",
-      "relatedLessonId": "lesson_mth_2",
-      "examBody": "WAEC",
-      "examYear": 2018,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $30\\%$ of ₦150.",
-      "options": [
-        "₦55",
-        "₦70",
-        "₦35",
-        "₦45"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦45",
-      "workedSteps": [
-        "Compute $\\frac{30}{100} \\times 150 = 45$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_9",
-      "relatedLessonId": "lesson_mth_3",
-      "examBody": "JAMB",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 + 4x + 3 = 0$.",
-      "options": [
-        "$x = -1$ or $x = -3$",
-        "$x = 1$ or $x = 3$",
-        "$x = 0$ or $x = -4$",
-        "$x = 1$ or $x = -2$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "x = -1 or -3",
-      "workedSteps": [
-        "Find two numbers whose sum is $4$ and product is $3$: they are $1$ and $3$ inside the brackets.",
-        "Factorize: $(x - (-1))(x - (-3)) = 0$, so $x = -1$ or $x = -3$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_10",
-      "relatedLessonId": "lesson_mth_4",
-      "examBody": "WAEC",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $5x + 13 = 23$.",
-      "options": [
-        "$3$",
-        "$2$",
-        "$4$",
-        "$1$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 2",
-      "workedSteps": [
-        "Subtract $13$ from both sides: $5x = 10$.",
-        "Divide by $5$: $x = 2$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_11",
+      "id": "q_mth_c_11",
       "relatedLessonId": "lesson_mth_5",
       "examBody": "JAMB",
       "examYear": 2021,
       "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 7x^{5}$ with respect to $x$.",
+      "stemMarkdown": "Convert $34_5$ to base 10.",
       "options": [
-        "$35x^{5}$",
-        "$7x^{4}$",
-        "$35x^{4}$",
-        "$42x^{4}$"
+        "19",
+        "17",
+        "21",
+        "15"
       ],
-      "correctIndex": 2,
-      "answerSummary": "35x^4",
+      "correctIndex": 0,
+      "answerSummary": "19",
       "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $7 \\times 5 = 35$ and reduce power to $4$."
+        "$3(5^1) + 4(5^0) = 15 + 4 = 19$."
       ],
       "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
+        "1": "Used $3(4) + 5$.",
+        "2": "Arithmetic error.",
+        "3": "$3(5) = 15$, forgot $+4$."
       },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
+      "examinerTip": "Expand using powers of the given base from right ($5^0$) to left ($5^1$).",
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_x_12",
+      "id": "q_mth_c_12",
       "relatedLessonId": "lesson_mth_6",
       "examBody": "WAEC",
       "examYear": 2022,
       "paperType": "objective",
-      "stemMarkdown": "Evaluate $50\\%$ of ₦400.",
+      "stemMarkdown": "Simplify $\\sqrt{50} + \\sqrt{18} - \\sqrt{8}$.",
       "options": [
-        "₦210",
-        "₦225",
-        "₦190",
-        "₦200"
+        "$6\\sqrt{2}$",
+        "$8\\sqrt{2}$",
+        "$4\\sqrt{2}$",
+        "$10\\sqrt{2}$"
       ],
-      "correctIndex": 3,
-      "answerSummary": "₦200",
+      "correctIndex": 0,
+      "answerSummary": "6\\sqrt{2}",
       "workedSteps": [
-        "Compute $\\frac{50}{100} \\times 400 = 200$."
+        "$\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{8} = 2\\sqrt{2}$.",
+        "$5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = 6\\sqrt{2}$."
       ],
       "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
+        "1": "Added $5 + 3$ without subtracting $2$.",
+        "2": "Subtracted twice.",
+        "3": "Added all coefficients."
       },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
+      "examinerTip": "Break every surd into $\\sqrt{\\text{perfect square} \\times 2}$ first.",
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_x_13",
+      "id": "q_mth_c_13",
       "relatedLessonId": "lesson_mth_1",
       "examBody": "JAMB",
       "examYear": 2023,
       "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 - 1x - 2 = 0$.",
+      "stemMarkdown": "Find the 10th term of the arithmetic progression $3, 7, 11, 15, \\dots$",
       "options": [
-        "$x = -1$ or $x = 2$",
-        "$x = 1$ or $x = -2$",
-        "$x = 0$ or $x = 1$",
-        "$x = 1$ or $x = 3$"
+        "39",
+        "43",
+        "35",
+        "40"
       ],
       "correctIndex": 0,
-      "answerSummary": "x = -1 or 2",
+      "answerSummary": "39",
       "workedSteps": [
-        "Find two numbers whose sum is $-1$ and product is $-2$: they are $1$ and $-2$ inside the brackets.",
-        "Factorize: $(x - (-1))(x - (2)) = 0$, so $x = -1$ or $x = 2$."
+        "First term $a = 3$, common difference $d = 4$.",
+        "$T_{10} = a + (10 - 1)d = 3 + 9(4) = 39$."
       ],
       "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
+        "1": "Used $n = 11$ ($3 + 10(4)$).",
+        "2": "Used $n = 9$ ($3 + 8(4)$).",
+        "3": "Multiplied $4 \\times 10$."
       },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
+      "examinerTip": "Always use $(n - 1)d$, not $nd$.",
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_x_14",
+      "id": "q_mth_c_14",
       "relatedLessonId": "lesson_mth_2",
-      "examBody": "WAEC",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $4x + 14 = 46$.",
-      "options": [
-        "$9$",
-        "$8$",
-        "$10$",
-        "$7$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 8",
-      "workedSteps": [
-        "Subtract $14$ from both sides: $4x = 32$.",
-        "Divide by $4$: $x = 8$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_15",
-      "relatedLessonId": "lesson_mth_3",
-      "examBody": "JAMB",
-      "examYear": 2018,
-      "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 3x^{6}$ with respect to $x$.",
-      "options": [
-        "$18x^{6}$",
-        "$3x^{5}$",
-        "$18x^{5}$",
-        "$21x^{5}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "18x^5",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $3 \\times 6 = 18$ and reduce power to $5$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_16",
-      "relatedLessonId": "lesson_mth_4",
-      "examBody": "WAEC",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $70\\%$ of ₦150.",
-      "options": [
-        "₦115",
-        "₦130",
-        "₦95",
-        "₦105"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦105",
-      "workedSteps": [
-        "Compute $\\frac{70}{100} \\times 150 = 105$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_17",
-      "relatedLessonId": "lesson_mth_5",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 - 9x + 20 = 0$.",
-      "options": [
-        "$x = 4$ or $x = 5$",
-        "$x = -4$ or $x = -5$",
-        "$x = 5$ or $x = 4$",
-        "$x = 6$ or $x = 6$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "x = 4 or 5",
-      "workedSteps": [
-        "Find two numbers whose sum is $-9$ and product is $20$: they are $-4$ and $-5$ inside the brackets.",
-        "Factorize: $(x - (4))(x - (5)) = 0$, so $x = 4$ or $x = 5$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_18",
-      "relatedLessonId": "lesson_mth_6",
       "examBody": "WAEC",
       "examYear": 2021,
       "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $4x + 10 = 34$.",
+      "stemMarkdown": "Calculate the volume of a cylinder of radius $7\\text{ cm}$ and height $10\\text{ cm}$. (Take $\\pi = \\frac{22}{7}$)",
       "options": [
-        "$7$",
-        "$6$",
-        "$8$",
-        "$5$"
+        "$1540\\text{ cm}^3$",
+        "$440\\text{ cm}^3$",
+        "$770\\text{ cm}^3$",
+        "$3080\\text{ cm}^3$"
       ],
-      "correctIndex": 1,
-      "answerSummary": "x = 6",
+      "correctIndex": 0,
+      "answerSummary": "1540\\text{ cm}^3",
       "workedSteps": [
-        "Subtract $10$ from both sides: $4x = 24$.",
-        "Divide by $4$: $x = 6$."
+        "$V = \\pi r^2 h = \\frac{22}{7} \\times 7 \\times 7 \\times 10 = 22 \\times 70 = 1540\\text{ cm}^3$."
       ],
       "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
+        "1": "$440\\text{ cm}^2$ is the curved surface area $2\\pi rh$.",
+        "2": "Used $\\frac{1}{2}\\pi r^2 h$.",
+        "3": "Multiplied by 2 unnecessarily."
       },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
+      "examinerTip": "Distinguish cylinder volume ($\\pi r^2 h$) from curved surface area ($2\\pi rh$).",
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_x_19",
-      "relatedLessonId": "lesson_mth_1",
+      "id": "q_mth_c_15",
+      "relatedLessonId": "lesson_mth_3",
+      "examBody": "NECO",
+      "examYear": 2022,
+      "paperType": "objective",
+      "stemMarkdown": "A fair die is tossed once. What is the probability of obtaining a prime number?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{6}$"
+      ],
+      "correctIndex": 0,
+      "answerSummary": "\\frac{1}{2}",
+      "workedSteps": [
+        "Sample space $= \\{1, 2, 3, 4, 5, 6\\}$.",
+        "Prime numbers on a die are $\\{2, 3, 5\\}$ (3 outcomes; note 1 is not prime).",
+        "Probability $= \\frac{3}{6} = \\frac{1}{2}$."
+      ],
+      "distractorNotes": {
+        "1": "Included only 2 and 3, forgetting 5.",
+        "2": "Wrongly counted 1 as a prime number.",
+        "3": "Counted only 1 outcome."
+      },
+      "examinerTip": "Remember: 1 is NOT a prime number; 2 is the only even prime.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q_mth_c_16",
+      "relatedLessonId": "lesson_mth_4",
       "examBody": "JAMB",
       "examYear": 2022,
       "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 6x^{3}$ with respect to $x$.",
+      "stemMarkdown": "In a class of 40 students, 25 offer Biology and 20 offer Chemistry. If 5 offer neither, how many offer both?",
       "options": [
-        "$18x^{3}$",
-        "$6x^{2}$",
-        "$18x^{2}$",
-        "$24x^{2}$"
+        "10",
+        "5",
+        "15",
+        "20"
       ],
-      "correctIndex": 2,
-      "answerSummary": "18x^2",
+      "correctIndex": 0,
+      "answerSummary": "10",
       "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $6 \\times 3 = 18$ and reduce power to $2$."
+        "Students offering at least one subject $= 40 - 5 = 35$.",
+        "$n(B \\cap C) = 25 + 20 - 35 = 10$."
       ],
       "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
+        "1": "Forgot to subtract 5 who offer neither.",
+        "2": "Subtracted 25 from 40.",
+        "3": "Copied Chemistry count."
       },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
+      "examinerTip": "Always subtract 'neither' from the total before applying $n(A) + n(B) - n(A \\cup B)$.",
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_x_20",
-      "relatedLessonId": "lesson_mth_2",
+      "id": "q_mth_c_17",
+      "relatedLessonId": "lesson_mth_5",
       "examBody": "WAEC",
       "examYear": 2023,
       "paperType": "objective",
-      "stemMarkdown": "Evaluate $20\\%$ of ₦350.",
+      "stemMarkdown": "Evaluate $\\int_0^2 (3x^2 + 2)\\,dx$.",
       "options": [
-        "₦80",
-        "₦95",
-        "₦60",
-        "₦70"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦70",
-      "workedSteps": [
-        "Compute $\\frac{20}{100} \\times 350 = 70$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_21",
-      "relatedLessonId": "lesson_mth_3",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 - 5x + 4 = 0$.",
-      "options": [
-        "$x = 1$ or $x = 4$",
-        "$x = -1$ or $x = -4$",
-        "$x = 2$ or $x = 3$",
-        "$x = 3$ or $x = 5$"
+        "12",
+        "8",
+        "10",
+        "14"
       ],
       "correctIndex": 0,
-      "answerSummary": "x = 1 or 4",
+      "answerSummary": "12",
       "workedSteps": [
-        "Find two numbers whose sum is $-5$ and product is $4$: they are $-1$ and $-4$ inside the brackets.",
-        "Factorize: $(x - (1))(x - (4)) = 0$, so $x = 1$ or $x = 4$."
+        "Integrate term by term: $\\left[x^3 + 2x\\right]_0^2$.",
+        "At $x = 2$: $2^3 + 2(2) = 8 + 4 = 12$; at $x = 0$: $0$."
       ],
       "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
+        "1": "Integrated $3x^2$ as $x^3$ but forgot $+2x$.",
+        "2": "Evaluated derivative instead of integral.",
+        "3": "Arithmetic error."
       },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
+      "examinerTip": "Check your integral by differentiating $x^3 + 2x$ back to $3x^2 + 2$.",
       "difficulty": "medium"
     },
     {
-      "id": "q_mth_x_22",
-      "relatedLessonId": "lesson_mth_4",
-      "examBody": "WAEC",
-      "examYear": 2018,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $5x + 9 = 24$.",
-      "options": [
-        "$4$",
-        "$3$",
-        "$5$",
-        "$2$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 3",
-      "workedSteps": [
-        "Subtract $9$ from both sides: $5x = 15$.",
-        "Divide by $5$: $x = 3$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_23",
-      "relatedLessonId": "lesson_mth_5",
-      "examBody": "JAMB",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 9x^{6}$ with respect to $x$.",
-      "options": [
-        "$54x^{6}$",
-        "$9x^{5}$",
-        "$54x^{5}$",
-        "$63x^{5}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "54x^5",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $9 \\times 6 = 54$ and reduce power to $5$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_24",
+      "id": "q_mth_c_18",
       "relatedLessonId": "lesson_mth_6",
-      "examBody": "WAEC",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $30\\%$ of ₦400.",
-      "options": [
-        "₦130",
-        "₦145",
-        "₦110",
-        "₦120"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦120",
-      "workedSteps": [
-        "Compute $\\frac{30}{100} \\times 400 = 120$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_25",
-      "relatedLessonId": "lesson_mth_1",
-      "examBody": "JAMB",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 - 10x + 24 = 0$.",
-      "options": [
-        "$x = 4$ or $x = 6$",
-        "$x = -4$ or $x = -6$",
-        "$x = 5$ or $x = 5$",
-        "$x = 6$ or $x = 7$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "x = 4 or 6",
-      "workedSteps": [
-        "Find two numbers whose sum is $-10$ and product is $24$: they are $-4$ and $-6$ inside the brackets.",
-        "Factorize: $(x - (4))(x - (6)) = 0$, so $x = 4$ or $x = 6$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_26",
-      "relatedLessonId": "lesson_mth_2",
-      "examBody": "WAEC",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $5x + 11 = 51$.",
-      "options": [
-        "$9$",
-        "$8$",
-        "$10$",
-        "$7$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 8",
-      "workedSteps": [
-        "Subtract $11$ from both sides: $5x = 40$.",
-        "Divide by $5$: $x = 8$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_27",
-      "relatedLessonId": "lesson_mth_3",
       "examBody": "JAMB",
       "examYear": 2023,
       "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 8x^{4}$ with respect to $x$.",
+      "stemMarkdown": "Find the mean of the numbers $4, 7, 9, 10, 15$.",
       "options": [
-        "$32x^{4}$",
-        "$8x^{3}$",
-        "$32x^{3}$",
-        "$40x^{3}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "32x^3",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $8 \\times 4 = 32$ and reduce power to $3$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_28",
-      "relatedLessonId": "lesson_mth_4",
-      "examBody": "WAEC",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $90\\%$ of ₦500.",
-      "options": [
-        "₦460",
-        "₦475",
-        "₦440",
-        "₦450"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦450",
-      "workedSteps": [
-        "Compute $\\frac{90}{100} \\times 500 = 450$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_29",
-      "relatedLessonId": "lesson_mth_5",
-      "examBody": "JAMB",
-      "examYear": 2018,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2  - 16 = 0$.",
-      "options": [
-        "$x = 4$ or $x = -4$",
-        "$x = -4$ or $x = 4$",
-        "$x = 5$ or $x = -5$",
-        "$x = 6$ or $x = -3$"
+        "9",
+        "8",
+        "10",
+        "7"
       ],
       "correctIndex": 0,
-      "answerSummary": "x = 4 or -4",
+      "answerSummary": "9",
       "workedSteps": [
-        "Find two numbers whose sum is $0$ and product is $-16$: they are $-4$ and $4$ inside the brackets.",
-        "Factorize: $(x - (4))(x - (-4)) = 0$, so $x = 4$ or $x = -4$."
+        "Sum $= 4 + 7 + 9 + 10 + 15 = 45$.",
+        "Mean $= \\frac{45}{5} = 9$."
       ],
       "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
+        "1": "Arithmetic division error.",
+        "2": "Picked the 4th number.",
+        "3": "Picked the 2nd number."
       },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_30",
-      "relatedLessonId": "lesson_mth_6",
-      "examBody": "WAEC",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $6x + 15 = 45$.",
-      "options": [
-        "$6$",
-        "$5$",
-        "$7$",
-        "$4$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 5",
-      "workedSteps": [
-        "Subtract $15$ from both sides: $6x = 30$.",
-        "Divide by $6$: $x = 5$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_31",
-      "relatedLessonId": "lesson_mth_1",
-      "examBody": "JAMB",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 2x^{3}$ with respect to $x$.",
-      "options": [
-        "$6x^{3}$",
-        "$2x^{2}$",
-        "$6x^{2}$",
-        "$8x^{2}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "6x^2",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $2 \\times 3 = 6$ and reduce power to $2$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_32",
-      "relatedLessonId": "lesson_mth_2",
-      "examBody": "WAEC",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $100\\%$ of ₦600.",
-      "options": [
-        "₦610",
-        "₦625",
-        "₦590",
-        "₦600"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦600",
-      "workedSteps": [
-        "Compute $\\frac{100}{100} \\times 600 = 600$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_33",
-      "relatedLessonId": "lesson_mth_3",
-      "examBody": "JAMB",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 - 2x - 24 = 0$.",
-      "options": [
-        "$x = -4$ or $x = 6$",
-        "$x = 4$ or $x = -6$",
-        "$x = -3$ or $x = 5$",
-        "$x = -2$ or $x = 7$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "x = -4 or 6",
-      "workedSteps": [
-        "Find two numbers whose sum is $-2$ and product is $-24$: they are $4$ and $-6$ inside the brackets.",
-        "Factorize: $(x - (-4))(x - (6)) = 0$, so $x = -4$ or $x = 6$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_34",
-      "relatedLessonId": "lesson_mth_4",
-      "examBody": "WAEC",
-      "examYear": 2023,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $5x + 5 = 50$.",
-      "options": [
-        "$10$",
-        "$9$",
-        "$11$",
-        "$8$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 9",
-      "workedSteps": [
-        "Subtract $5$ from both sides: $5x = 45$.",
-        "Divide by $5$: $x = 9$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_35",
-      "relatedLessonId": "lesson_mth_5",
-      "examBody": "JAMB",
-      "examYear": 2024,
-      "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 5x^{5}$ with respect to $x$.",
-      "options": [
-        "$25x^{5}$",
-        "$5x^{4}$",
-        "$25x^{4}$",
-        "$30x^{4}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "25x^4",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $5 \\times 5 = 25$ and reduce power to $4$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_36",
-      "relatedLessonId": "lesson_mth_6",
-      "examBody": "WAEC",
-      "examYear": 2018,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $30\\%$ of ₦600.",
-      "options": [
-        "₦190",
-        "₦205",
-        "₦170",
-        "₦180"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦180",
-      "workedSteps": [
-        "Compute $\\frac{30}{100} \\times 600 = 180$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_37",
-      "relatedLessonId": "lesson_mth_1",
-      "examBody": "JAMB",
-      "examYear": 2019,
-      "paperType": "objective",
-      "stemMarkdown": "Solve the quadratic equation $x^2 - 7x + 12 = 0$.",
-      "options": [
-        "$x = 3$ or $x = 4$",
-        "$x = -3$ or $x = -4$",
-        "$x = 4$ or $x = 3$",
-        "$x = 5$ or $x = 5$"
-      ],
-      "correctIndex": 0,
-      "answerSummary": "x = 3 or 4",
-      "workedSteps": [
-        "Find two numbers whose sum is $-7$ and product is $12$: they are $-3$ and $-4$ inside the brackets.",
-        "Factorize: $(x - (3))(x - (4)) = 0$, so $x = 3$ or $x = 4$."
-      ],
-      "distractorNotes": {
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Substitute one root back into the equation to confirm it gives 0.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_38",
-      "relatedLessonId": "lesson_mth_2",
-      "examBody": "WAEC",
-      "examYear": 2020,
-      "paperType": "objective",
-      "stemMarkdown": "Find $x$ if $6x + 11 = 47$.",
-      "options": [
-        "$7$",
-        "$6$",
-        "$8$",
-        "$5$"
-      ],
-      "correctIndex": 1,
-      "answerSummary": "x = 6",
-      "workedSteps": [
-        "Subtract $11$ from both sides: $6x = 36$.",
-        "Divide by $6$: $x = 6$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Isolate the term in $x$ first before dividing.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_39",
-      "relatedLessonId": "lesson_mth_3",
-      "examBody": "JAMB",
-      "examYear": 2021,
-      "paperType": "objective",
-      "stemMarkdown": "Differentiate $y = 6x^{5}$ with respect to $x$.",
-      "options": [
-        "$30x^{5}$",
-        "$6x^{4}$",
-        "$30x^{4}$",
-        "$36x^{4}$"
-      ],
-      "correctIndex": 2,
-      "answerSummary": "30x^4",
-      "workedSteps": [
-        "Use $\\frac{d}{dx}(ax^n) = anx^{n-1}$.",
-        "Multiply $6 \\times 5 = 30$ and reduce power to $4$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "3": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Always reduce the exponent by 1 after multiplying.",
-      "difficulty": "medium"
-    },
-    {
-      "id": "q_mth_x_40",
-      "relatedLessonId": "lesson_mth_4",
-      "examBody": "WAEC",
-      "examYear": 2022,
-      "paperType": "objective",
-      "stemMarkdown": "Evaluate $100\\%$ of ₦600.",
-      "options": [
-        "₦610",
-        "₦625",
-        "₦590",
-        "₦600"
-      ],
-      "correctIndex": 3,
-      "answerSummary": "₦600",
-      "workedSteps": [
-        "Compute $\\frac{100}{100} \\times 600 = 600$."
-      ],
-      "distractorNotes": {
-        "0": "Incorrect: does not satisfy the calculation.",
-        "1": "Incorrect: does not satisfy the calculation.",
-        "2": "Incorrect: does not satisfy the calculation."
-      },
-      "examinerTip": "Cancel zeros in the numerator and denominator first.",
+      "examinerTip": "Mean = sum of all items ÷ number of items.",
       "difficulty": "medium"
     }
   ]

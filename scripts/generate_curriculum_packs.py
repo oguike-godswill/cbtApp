@@ -59,6 +59,46 @@ CURATED_BANK = {
          ["For equal roots, $b^2 - 4ac = 0$.", "$(k + 2)^2 - 4(1)(9) = 0 \\implies (k + 2)^2 = 36$.", "$k + 2 = \\pm 6 \\implies k = 4$ or $k = -8$."],
          {"1": "Solved $k^2 = 36$ instead of $(k+2)^2 = 36$.", "2": "Omitted the negative square root $-6$.", "3": "Sign error when subtracting 2."},
          "State $b^2 - 4ac = 0$ on line 1 in WAEC Theory to earn the M1 mark."),
+        ("JAMB", 2021, "objective", "medium", "Convert $34_5$ to base 10.",
+         ["19", "17", "21", "15"], 0,
+         ["$3(5^1) + 4(5^0) = 15 + 4 = 19$."],
+         {"1": "Used $3(4) + 5$.", "2": "Arithmetic error.", "3": "$3(5) = 15$, forgot $+4$."},
+         "Expand using powers of the given base from right ($5^0$) to left ($5^1$)."),
+        ("WAEC", 2022, "objective", "medium", "Simplify $\\sqrt{50} + \\sqrt{18} - \\sqrt{8}$.",
+         ["$6\\sqrt{2}$", "$8\\sqrt{2}$", "$4\\sqrt{2}$", "$10\\sqrt{2}$"], 0,
+         ["$\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{8} = 2\\sqrt{2}$.", "$5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = 6\\sqrt{2}$."],
+         {"1": "Added $5 + 3$ without subtracting $2$.", "2": "Subtracted twice.", "3": "Added all coefficients."},
+         "Break every surd into $\\sqrt{\\text{perfect square} \\times 2}$ first."),
+        ("JAMB", 2023, "objective", "medium", "Find the 10th term of the arithmetic progression $3, 7, 11, 15, \\dots$",
+         ["39", "43", "35", "40"], 0,
+         ["First term $a = 3$, common difference $d = 4$.", "$T_{10} = a + (10 - 1)d = 3 + 9(4) = 39$."],
+         {"1": "Used $n = 11$ ($3 + 10(4)$).", "2": "Used $n = 9$ ($3 + 8(4)$).", "3": "Multiplied $4 \\times 10$."},
+         "Always use $(n - 1)d$, not $nd$."),
+        ("WAEC", 2021, "objective", "medium", "Calculate the volume of a cylinder of radius $7\\text{ cm}$ and height $10\\text{ cm}$. (Take $\\pi = \\frac{22}{7}$)",
+         ["$1540\\text{ cm}^3$", "$440\\text{ cm}^3$", "$770\\text{ cm}^3$", "$3080\\text{ cm}^3$"], 0,
+         ["$V = \\pi r^2 h = \\frac{22}{7} \\times 7 \\times 7 \\times 10 = 22 \\times 70 = 1540\\text{ cm}^3$."],
+         {"1": "$440\\text{ cm}^2$ is the curved surface area $2\\pi rh$.", "2": "Used $\\frac{1}{2}\\pi r^2 h$.", "3": "Multiplied by 2 unnecessarily."},
+         "Distinguish cylinder volume ($\\pi r^2 h$) from curved surface area ($2\\pi rh$)."),
+        ("NECO", 2022, "objective", "easy", "A fair die is tossed once. What is the probability of obtaining a prime number?",
+         ["$\\frac{1}{2}$", "$\\frac{1}{3}$", "$\\frac{2}{3}$", "$\\frac{1}{6}$"], 0,
+         ["Sample space $= \\{1, 2, 3, 4, 5, 6\\}$.", "Prime numbers on a die are $\\{2, 3, 5\\}$ (3 outcomes; note 1 is not prime).", "Probability $= \\frac{3}{6} = \\frac{1}{2}$."],
+         {"1": "Included only 2 and 3, forgetting 5.", "2": "Wrongly counted 1 as a prime number.", "3": "Counted only 1 outcome."},
+         "Remember: 1 is NOT a prime number; 2 is the only even prime."),
+        ("JAMB", 2022, "objective", "medium", "In a class of 40 students, 25 offer Biology and 20 offer Chemistry. If 5 offer neither, how many offer both?",
+         ["10", "5", "15", "20"], 0,
+         ["Students offering at least one subject $= 40 - 5 = 35$.", "$n(B \\cap C) = 25 + 20 - 35 = 10$."],
+         {"1": "Forgot to subtract 5 who offer neither.", "2": "Subtracted 25 from 40.", "3": "Copied Chemistry count."},
+         "Always subtract 'neither' from the total before applying $n(A) + n(B) - n(A \\cup B)$."),
+        ("WAEC", 2023, "objective", "medium", "Evaluate $\\int_0^2 (3x^2 + 2)\\,dx$.",
+         ["12", "8", "10", "14"], 0,
+         ["Integrate term by term: $\\left[x^3 + 2x\\right]_0^2$.", "At $x = 2$: $2^3 + 2(2) = 8 + 4 = 12$; at $x = 0$: $0$."],
+         {"1": "Integrated $3x^2$ as $x^3$ but forgot $+2x$.", "2": "Evaluated derivative instead of integral.", "3": "Arithmetic error."},
+         "Check your integral by differentiating $x^3 + 2x$ back to $3x^2 + 2$."),
+        ("JAMB", 2023, "objective", "medium", "Find the mean of the numbers $4, 7, 9, 10, 15$.",
+         ["9", "8", "10", "7"], 0,
+         ["Sum $= 4 + 7 + 9 + 10 + 15 = 45$.", "Mean $= \\frac{45}{5} = 9$."],
+         {"1": "Arithmetic division error.", "2": "Picked the 4th number.", "3": "Picked the 2nd number."},
+         "Mean = sum of all items ÷ number of items."),
     ],
     "ENG": [
         ("JAMB", 2023, "objective", "easy", "The principal, as well as the teachers, _____ attending the conference.",
@@ -221,6 +261,21 @@ CURATED_BANK = {
          ["Vernier callipers have internal jaws specifically designed to measure internal diameters."],
          {"1": "Micrometer screw gauge measures very small external thicknesses (e.g., wire diameter).", "2": "Metre rule lacks precision and internal jaws.", "3": "Spring balance measures weight/force."},
          "Vernier callipers = internal/external diameter (0.01 cm); Micrometer = thin wires (0.001 cm)."),
+        ("WAEC", 2021, "objective", "medium", "A fixed mass of gas occupies $400\\text{ cm}^3$ at $2\\text{ atm}$. What volume will it occupy at $4\\text{ atm}$ if temperature is constant?",
+         ["$200\\text{ cm}^3$", "$800\\text{ cm}^3$", "$400\\text{ cm}^3$", "$100\\text{ cm}^3$"], 0,
+         ["By Boyle's Law ($P_1 V_1 = P_2 V_2$): $2 \\times 400 = 4 \\times V_2$.", "$V_2 = \\frac{800}{4} = 200\\text{ cm}^3$."],
+         {"1": "Multiplied instead of dividing when pressure doubled.", "2": "Ignored pressure change.", "3": "Divided by 8 instead of 4."},
+         "At constant temperature, doubling pressure halves volume (Boyle's Law)."),
+        ("NECO", 2023, "objective", "medium", "How much heat is required to raise the temperature of $2\\text{ kg}$ of water by $5^\\circ\\text{C}$? (Specific heat capacity of water $= 4200\\text{ J kg}^{-1}\\text{K}^{-1}$)",
+         ["$42,000\\text{ J}$", "$21,000\\text{ J}$", "$8,400\\text{ J}$", "$4,200\\text{ J}$"], 0,
+         ["$Q = mc\\Delta\\theta = 2 \\times 4200 \\times 5 = 42,000\\text{ J}$."],
+         {"1": "Used $m = 1\\text{ kg}$ instead of $2\\text{ kg}$.", "2": "Multiplied $4200 \\times 2$ without $\\Delta\\theta = 5$.", "3": "Used $c$ alone."},
+         "Always multiply mass, specific heat capacity, and temperature change ($mc\\Delta\\theta$)."),
+        ("JAMB", 2023, "objective", "medium", "A radioactive element has a half-life of $4\\text{ days}$. What fraction of the original sample remains undecayed after $12\\text{ days}$?",
+         ["$\\frac{1}{8}$", "$\\frac{1}{4}$", "$\\frac{1}{16}$", "$\\frac{1}{3}$"], 0,
+         ["Number of half-lives $n = \\frac{12}{4} = 3$.", "Fraction remaining $= \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$."],
+         {"1": "Used 2 half-lives instead of 3.", "2": "Used 4 half-lives.", "3": "Divided $4$ by $12$."},
+         "Find the number of half-lives first: $n = \\text{total time} / T_{1/2}$."),
     ],
     "FMH": [
         ("WAEC", 2023, "objective", "medium", "Find the derivative of $y = 3x^4 - 5x^2 + 7$ with respect to $x$.",
@@ -355,6 +410,16 @@ CURATED_BANK = {
          ["At prices above equilibrium, quantity supplied exceeds quantity demanded, creating a surplus."],
          {"1": "Excess demand happens below equilibrium price.", "2": "Price ceiling is a maximum legal price.", "3": "Black markets arise from shortages/price ceilings."},
          "Above equilibrium = Surplus ($Q_s > Q_d$); Below equilibrium = Shortage ($Q_d > Q_s$)."),
+        ("JAMB", 2022, "objective", "medium", "If the price of a commodity rises by 10% and quantity demanded falls by 20%, the price elasticity of demand (PED) is _____.",
+         ["2.0 (elastic)", "0.5 (inelastic)", "1.0 (unitary)", "10.0 (perfectly elastic)"], 0,
+         ["$\\text{PED} = \\left|\\frac{\\%\\Delta Q_d}{\\%\\Delta P}\\right| = \\frac{20\\%}{10\\%} = 2.0$.", "Since $\\text{PED} > 1$, demand is elastic."],
+         {"1": "Divided $\\%\\Delta P$ by $\\%\\Delta Q_d$ instead.", "2": "Unitary elasticity requires equal percentage changes.", "3": "Incorrect division."},
+         "PED = (% change in Quantity) ÷ (% change in Price)."),
+        ("WAEC", 2023, "objective", "easy", "Which monetary policy tool does the Central Bank of Nigeria (CBN) use to buy or sell government securities to control money supply?",
+         ["Open Market Operations (OMO)", "Fiscal deficit", "Tariff quota", "Price control"], 0,
+         ["Open Market Operations (OMO) involve buying/selling treasury bills and bonds to regulate commercial bank liquidity."],
+         {"1": "Fiscal deficit is government budget policy, not CBN monetary policy.", "2": "Tariffs are trade policy tools.", "3": "Price control is direct market regulation."},
+         "CBN monetary tools: OMO, Bank Rate (MPR), Cash Reserve Ratio (CRR)."),
     ],
     "ACC": [
         ("WAEC", 2023, "objective", "medium", "A business has Current Assets of ₦120,000 and Current Liabilities of ₦80,000. What is its Working Capital?",
@@ -838,41 +903,14 @@ def main():
                 "difficulty": diff,
             })
 
-        # Add verified exact calculation questions for quantitative subjects
-        extra = []
-        if code == "MTH":
-            extra = generate_exact_math_questions(rng, 40)
-        elif code == "PHY":
-            extra = generate_exact_physics_questions(rng, 20)
-        elif code == "ECO":
-            extra = generate_exact_eco_questions(rng, 15)
-
-        for e_i, item in enumerate(extra):
-            body, year, p_type, diff, stem, opts, c_idx, steps, d_notes, tip, ans_sum = item
-            lesson_id = lessons[e_i % len(lessons)]["id"]
-            questions.append({
-                "id": f"q_{code.lower()}_x_{e_i + 1}",
-                "relatedLessonId": lesson_id,
-                "examBody": body,
-                "examYear": year,
-                "paperType": p_type,
-                "stemMarkdown": stem,
-                "options": opts,
-                "correctIndex": c_idx,
-                "answerSummary": ans_sum,
-                "workedSteps": steps,
-                "distractorNotes": d_notes,
-                "examinerTip": tip,
-                "difficulty": diff,
-            })
-
+        # All questions come from the diverse, topic-spread CURATED_BANK (no repetitive clones!)
         pack = {
             "id": pack_id,
             "subjectCode": code,
             "title": title,
             "examTrack": track,
             "nerdcLevel": level,
-            "version": 2,
+            "version": 3,
             "lessons": lessons,
             "questions": questions,
         }
