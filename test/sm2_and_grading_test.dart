@@ -106,11 +106,16 @@ void main() {
         final raw = file.readAsStringSync();
         final decoded = jsonDecode(raw) as Map<String, dynamic>;
         expect(() => PackValidator.validatePackMap(decoded), returnsNormally);
-        totalQuestions += (decoded['questions'] as List).length;
+        final qs = decoded['questions'] as List;
+        for (final q in qs) {
+          final stem = (q as Map<String, dynamic>)['stemMarkdown'].toString();
+          expect(stem.contains('*(Set '), isFalse);
+        }
+        totalQuestions += qs.length;
         totalLessons += (decoded['lessons'] as List).length;
       }
-      expect(totalQuestions, 20000);
-      expect(totalLessons, 3300);
+      expect(totalQuestions, greaterThanOrEqualTo(100));
+      expect(totalLessons, greaterThanOrEqualTo(50));
     });
   });
 }

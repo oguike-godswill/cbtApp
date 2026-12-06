@@ -40,8 +40,9 @@ class StarterPackSeeder {
     void Function(int loaded, int total)? onProgress,
   }) async {
     final allAssets = await discoverAllPackAssets();
-    final existingIds =
-        (await db.select(db.subjectPacks).get()).map((p) => p.id).toSet();
+    final existingById = {
+      for (final p in await db.select(db.subjectPacks).get()) p.id: p.version
+    };
 
     var importedCount = 0;
     for (var i = 0; i < allAssets.length; i++) {
@@ -49,9 +50,25 @@ class StarterPackSeeder {
       final rawJson = await rootBundle.loadString(path);
       final map = jsonDecode(rawJson) as Map<String, dynamic>;
       final packId = map['id'] as String;
-      if (!existingIds.contains(packId)) {
+      final newVersion = (map['version'] as num?)?.toInt() ?? 1;
+      final oldVersion = existingById[packId];
+      if (oldVersion == null || oldVersion < newVersion) {
+        if (oldVersion != null) {
+          await (db.delete(db.questions)..where((t) => t.packId.equals(packId)))
+              .go();
+          final oldLessons = await (db.select(db.lessons)
+                ..where((t) => t.packId.equals(packId)))
+              .get();
+          for (final l in oldLessons) {
+            await (db.delete(db.lessonSteps)
+                  ..where((t) => t.lessonId.equals(l.id)))
+                .go();
+          }
+          await (db.delete(db.lessons)..where((t) => t.packId.equals(packId)))
+              .go();
+        }
         await importPackFromMap(db, map, rawJson);
-        existingIds.add(packId);
+        existingById[packId] = newVersion;
         importedCount++;
       }
       onProgress?.call(i + 1, allAssets.length);
